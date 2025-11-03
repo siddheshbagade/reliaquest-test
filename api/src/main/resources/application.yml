@@ -1,2 +1,11 @@
 spring.application.name: employee-api
 server.port: 8111
+
+employee:
+  server:
+    base-url: http://localhost:8112/api/v1/employee
+    connectionRequestTimeout: 10000
+    responseTimeout: 10000
+    connectTimeout: 10000
+    maxConnection: 100
+    maxConnectionPerRoute: 10
